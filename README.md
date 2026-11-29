@@ -8,8 +8,6 @@
 - 🔭 Recent front end project  [Trend-Trek](https://nike-ecommerce-kappa.vercel.app/)
 
 -  🔭 Current Learning backend and Node , express 
--  👨‍🎓 Recently Graduated From TeerThanker Mahaveer University
-
 - 🌱 I’m currently gaining skills on ** Mongodb ,express and Node js**
 
 - 💬 Ask me about **Javascript , tailwind and UI Design **
